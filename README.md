@@ -1,6 +1,6 @@
 <!-- header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE4EF,50:F7E1F3,100:EEE3FC&height=150&section=header&text=Ra%C3%ADna%20Souza&fontSize=40&fontColor=A0527F&fontAlignY=36&desc=Software%20Engineer%20%40%20LSD%20%E2%80%A2%20CS%20%40%20UFCG&descSize=15&descAlignY=56&descAlign=50&animation=fadeIn"/>
 <p align="center"><img width="100%" src="assets/flower-garland.svg" alt=""/></p>
+<p align="center"><strong>Raína Souza</strong><br>Software Engineer @ SPLab • CS @ UFCG</p>
 
 <div align="center">
 
@@ -25,8 +25,7 @@
 
 Hi! I'm **Raína**, a 20-year-old Software Engineer from **Campina Grande, Brazil 🇧🇷** and a Computer Science student at **UFCG**.
 
-- 🌵 I work at the **[OCA — Observatório da Caatinga](https://github.com/OCA-UFCG)** (LSD/UFCG)
-- 🗺️ Mostly on **[Data Nordeste](https://datanordeste.sudene.gov.br)**, the open data platform of SUDENE
+- 💻 I work at the **[SPLab — Software Practices Laboratory](https://github.com/splab-ufcg)** (UFCG)
 - 🌱 Currently learning **Go**
 - 💜 I care about technology for social good
 
@@ -159,4 +158,4 @@ Hi! I'm **Raína**, a 20-year-old Software Engineer from **Campina Grande, Brazi
 
 <p align="center"><img width="100%" src="assets/flower-garland.svg" alt=""/></p>
 <!-- footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EEE3FC,50:F7E1F3,100:FFE4EF&height=90&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6BCB,50:FF8C42,100:FFE4EF&height=90&section=footer"/>
